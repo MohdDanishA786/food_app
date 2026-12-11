@@ -1,0 +1,16 @@
+{
+  "name": "online-food-delivery-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online Food Delivery Database final-year CSE project (MERN + SQLite 3NF)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "export-sqlite": "npm --prefix backend run export-sqlite",
+    "analytics:run": "npm --prefix backend run analytics:run",
+    "test:acceptance": "npm --prefix backend run test:acceptance",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
